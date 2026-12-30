@@ -1,0 +1,6 @@
+{
+  "name": "Tari's Kitchen",
+  "description": "Homestyle Goan and coastal Indian dining in Goa (15.3804138, 73.8751685). Explore the full menu, gallery, story, reviews, table reservations, and satellite directions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
